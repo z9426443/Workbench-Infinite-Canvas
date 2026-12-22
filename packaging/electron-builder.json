@@ -1,0 +1,38 @@
+﻿{
+  "appId": "com.workbench.desktop",
+  "productName": "Workbench",
+  "electronVersion": "45.2.1",
+  "directories": {
+    "output": "installer-output",
+    "buildResources": "build-resources"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "build-resources/icon.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": true,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Workbench",
+    "installerIcon": "build-resources/icon.ico",
+    "uninstallerIcon": "build-resources/icon.ico",
+    "artifactName": "Workbench-Setup-${version}.exe",
+    "language": "2052"
+  },
+  "publish": [
+    {
+      "provider": "generic",
+      "url": "http://127.0.0.1:18080/updates",
+      "channel": "latest"
+    }
+  ]
+}
+

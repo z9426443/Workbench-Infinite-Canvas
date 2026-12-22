@@ -1,0 +1,10 @@
+{
+  "name": "workbench",
+  "productName": "Workbench",
+  "version": "0.6.0",
+  "type": "module",
+  "main": "main.mjs",
+  "dependencies": {
+    "electron-updater": "^6.3.9"
+  }
+}

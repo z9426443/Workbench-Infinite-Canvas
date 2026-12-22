@@ -1,0 +1,46 @@
+﻿{
+    "name":  "workbench-infinite-canvas",
+    "productName":  "Workbench",
+    "version":  "1.1.0",
+    "description":  "Workbench Infinite Canvas - AI Creative Studio (customized from infinite-canvas 1.1.0)",
+    "author":  "Workbench",
+    "license":  "MIT",
+    "main":  "main.mjs",
+    "build":  {
+                  "appId":  "com.workbench.desktop",
+                  "productName":  "Workbench",
+                  "directories":  {
+                                      "output":  "installer-output",
+                                      "buildResources":  "build-resources"
+                                  },
+                  "win":  {
+                              "target":  [
+                                             {
+                                                 "target":  "nsis",
+                                                 "arch":  [
+                                                              "x64"
+                                                          ]
+                                             }
+                                         ],
+                              "icon":  "build-resources/icon.ico"
+                          },
+                  "nsis":  {
+                               "oneClick":  false,
+                               "perMachine":  true,
+                               "allowToChangeInstallationDirectory":  true,
+                               "createDesktopShortcut":  true,
+                               "createStartMenuShortcut":  true,
+                               "shortcutName":  "Workbench",
+                               "installerIcon":  "build-resources/icon.ico",
+                               "uninstallerIcon":  "build-resources/icon.ico",
+                               "artifactName":  "Workbench-Setup-${version}.exe",
+                               "language":  "2052"
+                           }
+              },
+    "dependencies":  {
+                         "png-to-ico":  "^3.0.2",
+                         "rcedit":  "^5.0.1",
+                         "resedit":  "^3.1.1",
+                         "sharp":  "^0.35.6"
+                     }
+}
